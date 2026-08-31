@@ -1,0 +1,37 @@
+.card-noticia {
+
+  background-color: #1d1a1a;
+  border: 5px solid #152944;
+  
+
+  border-radius: 12px;
+  
+ 
+  max-width: 450px;
+  
+ 
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  font-family: Arial, sans-serif;
+}
+
+.card-noticia h2 {
+  font-size: 20px;
+  color: #1e293b;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.meta-info {
+  font-size: 13px;
+  color: #94a3b8;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.card-noticia p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #475569;
+  margin: 0;
+}

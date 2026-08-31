@@ -1,0 +1,31 @@
+.tabela-precos {
+  width: 100%;
+  max-width: 500px;
+  border-collapse: collapse; 
+  font-family: Arial, sans-serif;
+  margin: 20px 0;
+}
+
+
+.tabela-precos th, 
+.tabela-precos td {
+  border: 1px solid #cbd5e1;
+  padding: 12px 16px;
+}
+
+
+.tabela-precos th {
+  background-color: #1e293b;
+  color: white;
+}
+
+
+.tabela-precos th, 
+.tabela-precos td {
+  text-align: center;
+}
+
+
+.tabela-precos tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}

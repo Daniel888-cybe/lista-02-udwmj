@@ -1,0 +1,25 @@
+.botao-estilizado {
+
+  text-decoration: none;
+
+  background-color: #4CAF50; 
+  color: white;
+  
+  
+
+  padding: 12px 24px;
+  border-radius: 8px;
+ 
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  display: inline-block;
+  
+ 
+  transition: background-color 0.3s ease;
+}
+
+
+.botao-estilizado:hover {
+  background-color: #45a049; 
+}

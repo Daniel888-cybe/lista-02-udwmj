@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #412807;
+    padding: 60px;
+    color: #d0c5bf;
+    background-image: url("imagemdefundopave.jpg");
+    background-size: center;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    text-align: center;
+    color: #12100e;
+    font-size: 40px;
+}
+
+h2 {
+    color: #030303;
+    border-bottom: 2px solid #7b3f00;
+    padding-bottom: 5px;
+}
+
+img {
+    width: 400px;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
+
+ul, ol {
+    color: #a59b9b;
+    font-size: 18px;
+    line-height: 1.8;
+}
